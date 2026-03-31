@@ -1,0 +1,19 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "title": "Local JSON Item 1",
+      "description": "This data is loaded from a bundled JSON file inside the app."
+    },
+    {
+      "id": 2,
+      "title": "Localization Ready",
+      "description": "You can keep app text in language files and switch locales later."
+    },
+    {
+      "id": 3,
+      "title": "Provider Connected",
+      "description": "The controller loads local data and updates the UI through ChangeNotifier."
+    }
+  ]
+}
